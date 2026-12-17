@@ -8,14 +8,14 @@ const certifications = [
     title: "AWS Academy Graduate – Cloud Foundations – Training Badge",
     issuer: "AWS Academy",
     date: "2026",
-    credentialUrl: "",
+    credentialUrl: "https://www.credly.com/go/zfodo4Q",
     badge: "🏅",
   },
   {
     title: "AWS Academy Graduate – Cloud Architect",
     issuer: "AWS Academy",
     date: "2026",
-    credentialUrl: "",
+    credentialUrl: "https://www.credly.com/go/tkeQWvja",
     badge: "🏅",
   },
   {
