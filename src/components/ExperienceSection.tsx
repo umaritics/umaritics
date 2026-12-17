@@ -5,20 +5,39 @@ import { Calendar, MapPin } from "lucide-react";
 
 const experiences = [
   {
-    role: "Software Developer",
-    company: "FYESoft Technologies, New York, U.S.A",
-    period: "August 2025 – Present",
-    location: "Remote",
+    role: "Junior Software Developer (prev. Software Development Intern)",
+    company: "CuraTech (Pvt) Ltd / FYESoft Technologies",
+    period: "August 2025 – Present (Junior Dev since July 2026)",
+    location: "Pakistan / Remote",
     description:
-      "Designing and implementing end-to-end business solutions as part of the core team, collaborating across development to deliver scalable and high-quality applications.",
+      "Building SehatBox, a 13-role B2B2C health-tech operations platform (Angular portal, Directus/PostgreSQL backend with 39 custom extensions, Expo apps) automating chronic-medication fulfillment. Built automated order and QR/barcode logistics pipelines with RBAC, SMS approval links, an in-house delivery backend (signed QR labels, geofenced proof-of-delivery, transactional COD capture), a cash-remittance workflow, a unified support-case system, and auditable direct procurement, along with technical and client handover documentation.",
     tech: [
       "Angular",
       "PostgreSQL",
+      "Directus",
+      "Expo",
+      "TypeScript",
       "Python",
       "Google Cloud",
-      "TypeScript",
-      "Directus",
+      "REST APIs",
+      "RBAC",
       "Jira",
+      "Git",
+    ],
+  },
+  {
+    role: "Junior Full Stack Engineer",
+    company: "GrydIn (Confidential US Client Engagement)",
+    period: "August 2026 – October 2026",
+    location: "Islamabad / Remote",
+    description:
+      "Engineered performance and matching improvements for a US-based job-matching platform. Cut warm job-feed API latency by ~92% (204 ms to 15.6 ms) via Redis/in-memory micro-caching and ETag/304 with invalidation, reduced per-request filtering prep from ~25.6 ms to ~1.1 ms, replaced literal title matching with role-family matching and ranking (4 to 1,476 matches on a 22.7k-job corpus), root-caused crawl-tier config mismatches, fixed source-toggle race conditions, modularized a 7.5k-line page (-15%), and verified optimizations with Claude Code benchmark and parity suites.",
+    tech: [
+      "TypeScript",
+      "Redis",
+      "REST APIs",
+      "Claude Code",
+      "Benchmarking",
       "Git",
     ],
   },
@@ -32,7 +51,7 @@ const experiences = [
     tech: ["Videoscribe", "Audacity", "DaVinci Resolve"],
   },
   {
-    role: "Web Development Intern",
+    role: "Full Stack Developer Intern (Part-Time)",
     company: "Nexium",
     period: "July 2025 – August 2025",
     location: "Remote",
@@ -51,7 +70,7 @@ const experiences = [
     ],
   },
   {
-    role: "Data Science Intern",
+    role: "Data Engineer Intern (Part-Time)",
     company: "AI GenMat",
     period: "June 2025 – August 2025",
     location: "Remote",

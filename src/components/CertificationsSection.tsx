@@ -5,6 +5,27 @@ import { Award, ExternalLink, Calendar } from "lucide-react";
 
 const certifications = [
   {
+    title: "AWS Academy Graduate – Cloud Foundations – Training Badge",
+    issuer: "AWS Academy",
+    date: "2026",
+    credentialUrl: "",
+    badge: "🏅",
+  },
+  {
+    title: "AWS Academy Graduate – Cloud Architect",
+    issuer: "AWS Academy",
+    date: "2026",
+    credentialUrl: "",
+    badge: "🏅",
+  },
+  {
+    title: "AWS Cloud Solutions Architect",
+    issuer: "AWS Skill Builder",
+    date: "2026",
+    credentialUrl: "",
+    badge: "🏅",
+  },
+  {
     title: "Frontend Development in Angular",
     issuer: "Board Infinity",
     date: "2025",

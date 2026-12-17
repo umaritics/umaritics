@@ -10,7 +10,7 @@ const AboutSection = () => {
   const stats = [
     { label: "Years Experience", value: "1+", icon: Coffee },
     { label: "Projects Completed", value: "10+", icon: Zap },
-    { label: "Technologies", value: "15+", icon: Terminal },
+    { label: "Technologies", value: "20+", icon: Terminal },
     { label: "Countries Served", value: "3+", icon: Globe },
   ];
 
@@ -32,22 +32,24 @@ const AboutSection = () => {
           <div className="absolute bottom-0 left-0 w-20 h-20 border-b-2 border-l-2 border-primary/10 rounded-bl-xl" />
 
           <p className="text-secondary-foreground leading-relaxed mb-4">
-            I'm a{" "}
+            I'm an{" "}
             <span className="text-primary font-semibold">
-              Solutions Engineer
+              AI Automation & Full-Stack Engineer
             </span>{" "}
-            and Computer Scientist with a passion for crafting scalable,
-            performant software across web, mobile, and desktop platforms.
+            and Computer Science student at FAST-NUCES Islamabad who turns
+            manual, request-driven operations into tracked, automated pipelines
+            across web, mobile, and desktop platforms.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            My expertise spans the full software development lifecycle — from
-            architecting systems and writing clean code to deploying and
-            maintaining production-grade applications. I thrive on turning
-            complex business requirements into intuitive, efficient solutions.
+            I work in production on a B2B2C health-tech operations platform
+            covering recurring orders, vendor sourcing, dispatch, and cash
+            reconciliation, as well as a US client's job-matching platform where
+            I cut API latency by ~92%.
           </p>
           <p className="text-muted-foreground leading-relaxed">
-            When I'm not coding, you'll find me exploring new technologies,
-            contributing to open-source, or mentoring aspiring developers.
+            I use Claude Code as a daily engineering tool to build, benchmark,
+            and verify changes, taking loosely defined problems from idea to
+            shipped, documented systems without hand-holding.
           </p>
         </motion.div>
 

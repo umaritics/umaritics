@@ -16,11 +16,23 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Android SDK for a Social Collaboration Platform",
+    description:
+      "Kotlin Android SDK (AAR, ~22 API entry points) with a Unity JNI bridge for third-party app registration, data exchange, and deep linking.",
+    longDescription:
+      "Client project: Built a Kotlin Android SDK (AAR with ~22 API entry points) enabling third-party apps to register with a host app, exchange data, and deep-link into it with zero SDK-side networking. Added a Unity integration via a JNI bridge and a sample app for manual QA of initialization, data exchange, and deep-link flows.",
+    images: [
+      "https://placehold.co/800x500/1a1a1a/e2e8f0?text=Android+SDK+%2B+Unity+JNI",
+    ],
+    tech: ["Kotlin", "Android AAR", "Unity", "JNI", "Deep Linking"],
+    category: "Mobile / SDK",
+  },
+  {
     title: "Resumator",
     description:
-      "AI-powered resume generator built to create professional CVs dynamically.",
+      "AI-powered resume generator that parses unstructured PDFs with the Gemini API into a strict JSON schema.",
     longDescription:
-      "An intelligent resume generation tool that leverages the Gemini API to help users craft professional resumes seamlessly. Built for high performance and fast global access.",
+      "A Next.js application that parses unstructured PDFs and uses the Gemini API to map text into a strict JSON schema, minimizing hallucinations, and generates tailored, professionally formatted resumes via custom API routes for prompt structuring and JSON parsing.",
     images: [
       "/assets/resumator/main1.png",
       "/assets/resumator/main2.png",
@@ -40,9 +52,9 @@ const projects: Project[] = [
   {
     title: "Inkblot",
     description:
-      "A highly concurrent, real-time multiplayer drawing platform featuring low-latency state synchronization.",
+      "Real-time multiplayer drawing platform supporting up to 12 users per room with low-latency Socket.IO state sync and late-join canvas replay.",
     longDescription:
-      "A full-stack, scalable multiplayer web application engineered to handle complex distributed client states. It features a collaborative WebSockets canvas with concurrent rendering, a custom stateless JWT authentication pipeline, and a comprehensive Admin Dashboard with Role-Based Access Control (RBAC). Built to handle multi-client room orchestration, configurable event loops, and dynamic state-recovery via Socket.IO snapshot replay.",
+      "A full-stack multiplayer drawing platform supporting up to 12 users per room with low-latency state synchronization via Socket.IO and a late-join canvas replay mechanism. Implements secure session management using httpOnly JWTs, bcrypt password hashing, and Role-Based Access Control (RBAC).",
     images: [
       "/assets/inkblot/Auth.png",
       "/assets/inkblot/Dashboard.png",

@@ -15,10 +15,11 @@ const glitchVariants = {
 };
 
 const subtitles = [
+  "AI Automation & Full-Stack Engineer",
+  "Workflow Automation Specialist",
+  "B2B Operations Systems Builder",
   "Solutions Engineer",
   "Software Developer",
-  "Full Stack Builder",
-  "Problem Solver",
 ];
 
 interface Particle {

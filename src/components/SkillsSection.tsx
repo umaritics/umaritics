@@ -11,6 +11,11 @@ interface Skill {
 const skills: Skill[] = [
   // Languages
   {
+    name: "C",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg",
+    category: "Languages",
+  },
+  {
     name: "Java",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg",
     category: "Languages",
@@ -119,11 +124,21 @@ const skills: Skill[] = [
     icon: "https://cdn.simpleicons.org/directus",
     category: "Backend",
   },
+  {
+    name: "FastAPI",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg",
+    category: "Backend",
+  },
 
   // Mobile & Desktop
   {
     name: "Android",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg",
+    category: "Mobile",
+  },
+  {
+    name: "Expo",
+    icon: "https://cdn.simpleicons.org/expo",
     category: "Mobile",
   },
   {
@@ -166,6 +181,11 @@ const skills: Skill[] = [
   {
     name: "Supabase",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg",
+    category: "Databases",
+  },
+  {
+    name: "Redis",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg",
     category: "Databases",
   },
 
@@ -233,6 +253,31 @@ const skills: Skill[] = [
   {
     name: "Figma",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg",
+    category: "Tools & Libraries",
+  },
+  {
+    name: "Claude Code",
+    icon: "https://cdn.simpleicons.org/claude",
+    category: "Tools & Libraries",
+  },
+  {
+    name: "Gemini API",
+    icon: "https://cdn.simpleicons.org/googlegemini",
+    category: "Tools & Libraries",
+  },
+  {
+    name: "AWS",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+    category: "Tools & Libraries",
+  },
+  {
+    name: "GitHub",
+    icon: "https://cdn.simpleicons.org/github",
+    category: "Tools & Libraries",
+  },
+  {
+    name: "Cursor",
+    icon: "https://cdn.simpleicons.org/cursor",
     category: "Tools & Libraries",
   },
 ];

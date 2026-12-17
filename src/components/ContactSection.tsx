@@ -50,7 +50,11 @@ const ContactSection = () => {
           >
             {[
               { icon: Mail, label: "Email", value: "umar.irpk@gmail.com" },
-              { icon: MapPin, label: "Location", value: "Available Worldwide" },
+              {
+                icon: MapPin,
+                label: "Location",
+                value: "Islamabad, Pakistan · Available Worldwide",
+              },
             ].map((item, i) => (
               <motion.div
                 key={item.label}
