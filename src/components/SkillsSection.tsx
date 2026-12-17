@@ -322,11 +322,11 @@ const SkillsSection = () => {
                 {catSkills.map((skill, i) => (
                   <motion.div
                     key={skill.name}
-                    initial={{ opacity: 0, y: 30, rotateY: 90 }}
-                    animate={isInView ? { opacity: 1, y: 0, rotateY: 0 } : {}}
+                    initial={{ opacity: 0, y: 16 }}
+                    animate={isInView ? { opacity: 1, y: 0 } : {}}
                     transition={{
-                      delay: catIndex * 0.1 + i * 0.07,
-                      duration: 0.5,
+                      delay: Math.min(i * 0.03, 0.3),
+                      duration: 0.35,
                     }}
                     whileHover={{
                       y: -8,
@@ -341,6 +341,7 @@ const SkillsSection = () => {
                       alt={skill.name}
                       className="w-8 h-8"
                       loading="lazy"
+                      decoding="async"
                       whileHover={{ rotate: 15 }}
                       style={{
                         filter: skill.icon.includes("simpleicons")

@@ -291,19 +291,23 @@ const StackingProjectCard = ({
         <div className="flex flex-col lg:flex-row">
           {/* Large image frame - left side */}
           <div className="relative w-full lg:w-1/2 h-64 sm:h-72 lg:h-[400px] overflow-hidden bg-muted">
-            {project.images.map((img, imgI) => (
-              <img
-                key={imgI}
-                src={img}
-                alt={`${project.title} screenshot ${imgI + 1}`}
-                className={`absolute inset-0 w-full h-full object-contain transition-all duration-1000 ${
-                  imgI === currentImage
-                    ? "opacity-100 scale-100"
-                    : "opacity-0 scale-105"
-                }`}
-                loading="lazy"
-              />
-            ))}
+            {project.images.map((img, imgI) => {
+              if (imgI !== 0 && !isHovered && imgI !== currentImage) return null;
+              return (
+                <img
+                  key={imgI}
+                  src={img}
+                  alt={`${project.title} screenshot ${imgI + 1}`}
+                  className={`absolute inset-0 w-full h-full object-contain transition-all duration-1000 ${
+                    imgI === currentImage
+                      ? "opacity-100 scale-100"
+                      : "opacity-0 scale-105"
+                  }`}
+                  loading="lazy"
+                  decoding="async"
+                />
+              );
+            })}
             {/* Overlay gradient */}
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-card/20 hidden lg:block" />
             <div className="absolute inset-0 bg-gradient-to-t from-card/90 via-transparent to-transparent lg:hidden" />

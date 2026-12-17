@@ -1,8 +1,9 @@
-import { useEffect, useState, useCallback, useRef } from "react";
+import { useEffect, useState, useCallback, useRef, lazy, Suspense } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import HeroScene from "./HeroScene";
 import HeroCircuit from "./HeroCircuit";
 import { ChevronDown, Github, Linkedin, Twitter } from "lucide-react";
+
+const HeroScene = lazy(() => import("./HeroScene"));
 
 const glitchVariants = {
   hidden: { opacity: 0, y: 40, skewX: -10 },
@@ -127,7 +128,9 @@ const HeroSection = () => {
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
       onClick={handleClick}
     >
-      <HeroScene />
+      <Suspense fallback={null}>
+        <HeroScene />
+      </Suspense>
       <HeroCircuit />
       <ParticleBurst particles={particles} />
 

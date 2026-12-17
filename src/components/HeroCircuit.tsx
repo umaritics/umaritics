@@ -22,13 +22,14 @@ const HeroCircuit = () => {
     if (!ctx) return;
 
     let animId: number;
-    const dpr = window.devicePixelRatio || 1;
+    let isVisible = true;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
     const resize = () => {
       const rect = canvas.getBoundingClientRect();
       canvas.width = rect.width * dpr;
       canvas.height = rect.height * dpr;
-      ctx.scale(dpr, dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
     resize();
     window.addEventListener("resize", resize);
@@ -98,28 +99,29 @@ const HeroCircuit = () => {
       const H = h();
       ctx.clearRect(0, 0, W, H);
 
-      // Draw static circuit traces
+      // Draw static circuit traces in a single batched path
       ctx.strokeStyle = "hsla(25, 95%, 53%, 0.04)";
       ctx.lineWidth = 1;
+      ctx.beginPath();
       edges.forEach(([a, b]) => {
         const pA = getPos(nodes[a]);
         const pB = getPos(nodes[b]);
-        ctx.beginPath();
         ctx.moveTo(pA.x, pA.y);
         // Right-angle path
         ctx.lineTo(pB.x, pA.y);
         ctx.lineTo(pB.x, pB.y);
-        ctx.stroke();
       });
+      ctx.stroke();
 
-      // Draw nodes
+      // Draw nodes in a single batched path
       ctx.fillStyle = "hsla(25, 95%, 53%, 0.06)";
+      ctx.beginPath();
       nodes.forEach((n) => {
         const p = getPos(n);
-        ctx.beginPath();
+        ctx.moveTo(p.x + 2, p.y);
         ctx.arc(p.x, p.y, 2, 0, Math.PI * 2);
-        ctx.fill();
       });
+      ctx.fill();
 
       // Animate transmission pulses
       time += 0.016;
@@ -189,13 +191,30 @@ const HeroCircuit = () => {
         }
       });
 
-      animId = requestAnimationFrame(draw);
+      if (isVisible) {
+        animId = requestAnimationFrame(draw);
+      }
     };
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        const wasVisible = isVisible;
+        isVisible = entry.isIntersecting;
+        if (isVisible && !wasVisible) {
+          animId = requestAnimationFrame(draw);
+        } else if (!isVisible) {
+          cancelAnimationFrame(animId);
+        }
+      },
+      { threshold: 0.05 }
+    );
+    observer.observe(canvas);
 
     draw();
 
     return () => {
       cancelAnimationFrame(animId);
+      observer.disconnect();
       window.removeEventListener("resize", resize);
     };
   }, []);

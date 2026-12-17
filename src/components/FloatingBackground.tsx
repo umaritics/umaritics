@@ -1,9 +1,7 @@
 import { useEffect, useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
 
 const FloatingBackground = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const { scrollYProgress } = useScroll();
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -13,10 +11,9 @@ const FloatingBackground = () => {
 
     const resize = () => {
       canvas.width = window.innerWidth;
-      canvas.height = document.documentElement.scrollHeight;
+      canvas.height = window.innerHeight;
     };
     resize();
-    window.addEventListener('resize', resize);
 
     // Circuit board nodes
     const nodes: { x: number; y: number; connections: number[] }[] = [];
@@ -76,7 +73,6 @@ const FloatingBackground = () => {
     window.addEventListener('resize', handleResize);
 
     return () => {
-      window.removeEventListener('resize', resize);
       window.removeEventListener('resize', handleResize);
     };
   }, []);
